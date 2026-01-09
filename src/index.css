@@ -1,0 +1,80 @@
+@import "tailwindcss"; 
+
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+    --color-dark-100: #1a1a1a;
+    --color-dark-200: #1f1f1f; 
+    --color-dark-300: #2d2d2d;
+    --color-dark-400: #3d3d3d;
+    --color-purple: #8B5CF6;
+    --color-pink: #EC4899;
+    --color-blue: #3B82F6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section, [id] {
+    scroll-margin-top: 80px;
+}
+
+* {
+    font-family: 'Saira', sans-serif;
+}
+.typewriter {
+    overflow: hidden;
+    border-right: 0.15em solid #f97316; 
+    white-space: nowrap;
+    width: 0;
+    display: inline-block; 
+    
+    animation: 
+        typing 4s steps(14, end) infinite alternate, 
+        blink-caret 0.75s step-end infinite;
+}
+
+
+@keyframes typing {
+    0% { width: 0; }           
+    40%, 60% { width: 14ch; }  
+    100% { width: 0; }         
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: #f97316; }
+}
+
+
+
+
+.home__img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    
+    animation: 
+        morph 8s ease-in-out infinite,
+        float 4s ease-in-out infinite alternate;
+
+    border: 6px double #000000; 
+    
+    /* Shadow mē ahiya thi kadhi nakhyu che */
+    box-shadow: none; 
+        
+    background-color: #1a1a1a; 
+    overflow: hidden; 
+}
+
+@keyframes morph {
+    0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+    50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+    100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+}
+
+@keyframes float {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-20px); }
+}
